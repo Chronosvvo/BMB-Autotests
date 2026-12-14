@@ -1,1 +1,1 @@
-{"name":"Deploy dev #66","stats":{"failed":1,"broken":0,"skipped":0,"passed":18,"unknown":0,"total":19},"status":"failed","duration":78255,"createdAt":1797248750382,"plugin":"Allure2","meta":{"reportId":"84d5ccf8-4503-4a9a-8cf3-a953699b330b","singleFile":false}}
+{"name":"Deploy dev #67","stats":{"failed":1,"broken":0,"skipped":0,"passed":18,"unknown":0,"total":19},"status":"failed","duration":58243,"createdAt":1797249394716,"plugin":"Allure2","meta":{"reportId":"b3a28229-a984-4438-a122-ad39fb453513","singleFile":false}}
